@@ -653,6 +653,8 @@ ApplicationWindow {
 
     Menu {
         id: rowMenu
+        background: Rectangle { implicitWidth: 210; color: "#ffffff"; radius: 8; border.color: root.line }
+        padding: 4
         objectName: "rowMenu"
         property string pid: ""
         property string pname: ""
@@ -662,6 +664,8 @@ ApplicationWindow {
     }
     Menu {
         id: tabMenu
+        background: Rectangle { implicitWidth: 210; color: "#ffffff"; radius: 8; border.color: root.line }
+        padding: 4
         objectName: "tabMenu"
         property int ti: -1
         readonly property string pid: ti >= 0 && ti < tabs.count ? tabs.get(ti).profileId : ""
@@ -675,6 +679,8 @@ ApplicationWindow {
     }
     Menu {
         id: webMenu
+        background: Rectangle { implicitWidth: 210; color: "#ffffff"; radius: 8; border.color: root.line }
+        padding: 4
         objectName: "webMenu"
         property var wv: null
         property string link: ""
@@ -700,6 +706,8 @@ ApplicationWindow {
     }
     Menu {
         id: moveMenu
+        background: Rectangle { implicitWidth: 210; color: "#ffffff"; radius: 8; border.color: root.line }
+        padding: 4
         Instantiator {
             model: root.moveChoices
             delegate: MenuItem { text: modelData.label; onTriggered: root.bulkMove(modelData.name) }
@@ -709,6 +717,8 @@ ApplicationWindow {
     }
     Menu {
         id: folderMenu
+        background: Rectangle { implicitWidth: 210; color: "#ffffff"; radius: 8; border.color: root.line }
+        padding: 4
         property string fname: ""
         MenuItem { text: "Excluir pasta (mantém os perfis)"; onTriggered: root.removeFolder(folderMenu.fname) }
     }
