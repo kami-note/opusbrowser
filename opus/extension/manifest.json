@@ -1,0 +1,8 @@
+{
+  "manifest_version": 3,
+  "name": "OpusBrowser Abas",
+  "version": "1.0",
+  "description": "Liga as abas do navegador à barra do OpusBrowser. Só usa a API de abas: não lê nem altera o conteúdo das páginas.",
+  "permissions": ["tabs"],
+  "background": { "service_worker": "background.js" }
+}
